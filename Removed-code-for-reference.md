@@ -1,5 +1,11 @@
 ## setPowerProfile powerSettings
 ``` powershell
+Function setPowerProfile {
+    $powerPlans = Get-WMIObject -namespace "root\cimv2\power" -class Win32_powerplan
+    $powerPlanGUIDs = $powerPlans.InstanceId
+    $powerPlanGUIDAMD = $powerPlanGUIDs.split("`r`n") | ForEach {$_} | Select-String -Pattern "9897998c-92de-4669-853f-b7cd3ecb2790"
+}
+
 Function powerSettings {
     ###############################################################################################################################################
         # Processor specific config settings to disable core parking etc 
