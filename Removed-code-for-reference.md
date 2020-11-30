@@ -1,6 +1,6 @@
 ## setPowerProfile powerSettings
 ``` powershell
-Function powerSetings {
+Function powerSettings {
     ###############################################################################################################################################
         # Processor specific config settings to disable core parking etc 
         # https://docs.microsoft.com/en-us/previous-versions/windows/hardware/design/dn642106(v=vs.85)
