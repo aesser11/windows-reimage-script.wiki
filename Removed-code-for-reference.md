@@ -1,4 +1,18 @@
-## setPowerProfile powerSettings
+## Windows 10 Apps
+``` powershell
+Function removeWin10Apps {
+    <#
+    # suppress errors for these cmdlets, very noisy when working with a whitelist
+    foreach ($app in $win10AppWhitelist) {
+        Get-AppxPackage -AllUsers | Where-Object {$_.Name -notlike "$app"} | Remove-AppxPackage -ErrorAction Ignore
+        Get-AppXProvisionedPackage -Online | Where-Object {$_.DisplayName -notlike "$app"} | Remove-AppxProvisionedPackage -Online -ErrorAction Ignore
+    }
+    # reinstall all apps 
+    # Get-AppxPackage -AllUsers| Foreach {Add-AppxPackage -DisableDevelopmentMode -Register "$($_.InstallLocation)\AppXManifest.xml"}
+    #>
+}
+```
+## Power Profile Settings
 ``` powershell
 Function setPowerProfile {
     $powerPlans = Get-WMIObject -namespace "root\cimv2\power" -class Win32_powerplan
