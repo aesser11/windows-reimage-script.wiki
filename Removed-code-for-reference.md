@@ -200,5 +200,18 @@ Function configureNightLight {
     Set-BlueLightReductionSettings -StartHour 21 -StartMinutes 00 -EndHour 7 -EndMinutes 0 -Enabled $true -NightColorTemperature 3400
 }
 ```
+## Disable HomeGroup
+``` powershell
+# HomeGroup
+<#
+Function disableHomeGroup {
+    Write-Host "Disabling HomeGroup through 'HomeGroup Provider' && 'HomeGroup Listener' services " -ForegroundColor Green 
+    Set-Service HomeGroupListener -StartupType Disabled
+    Set-Service HomeGroupProvider -StartupType Disabled
+    Set-Service HomeGroupListener -Status Stopped
+    Set-Service HomeGroupProvider -Status Stopped
+}
+#>
+```
 
 ## Other Functions Here
