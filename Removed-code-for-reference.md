@@ -386,4 +386,15 @@ Set-ItemProperty -Path "HKLM:\SOFTWARE\Policies\Microsoft\Windows\CloudContent" 
         Set-ItemProperty -Path $raPath -Name "Value" -Type String -Value "Deny" -Force
 }
 ```
+## Download Electrum Manually
+            <#
+            "electrum" {
+                # download manually - get hardcoded version in download
+                # https://electrum.org/#download
+                # https://download.electrum.org/3.3.8/electrum-3.3.8-setup.exe
+                # $version = (Invoke-WebRequest -Uri "https://download.electrum.org/" -UseBasicParsing).Links.Href | %{ new-object System.Version ($_) } | sort
+            }
+            #>
+```
+
 ## Other Functions Here
