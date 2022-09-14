@@ -19,9 +19,10 @@
 ### Personal
 - install 3rd party apps
   - geforce experience
-    - disable GeForce Experience game optimization & in-game overlay (install bundled w/ nvidia drivers)
   - chrome, steam, discord, battlenet, spotify, teamviewer, 
-    - teamviewer: whitelist my account, disable random password generation, assign to my account, anything else? 
+- configure 3rd party apps
+  - teamviewer: whitelist my account, disable random password generation, assign to my account, anything else? 
+  - disable GeForce Experience game optimization & in-game overlay (install bundled w/ nvidia drivers)
 - set default apps
   - default browser (fix edge links >.<)
 - disable mouse acceleration
