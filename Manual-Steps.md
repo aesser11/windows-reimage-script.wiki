@@ -9,7 +9,7 @@
 - [install essential 3rd party apps](https://github.com/aesser11/windows-reimage-script/wiki/Manual-Steps#essential-manual)
 - run windows updates
   - restart
-- uninstall trash apps
+- uninstall trash apps (appx package commands)
   - restart & validate
 
 ***
@@ -33,23 +33,23 @@ Disable-WindowsOptionalFeature -Online -FeatureName "SMB1Protocol" -NoRestart
 Disable-WindowsOptionalFeature -Online -FeatureName "SMB1Protocol-Client" -NoRestart
 Disable-WindowsOptionalFeature -Online -FeatureName "SMB1Protocol-Server" -NoRestart
 ```
-- set power profile (high performance)
+- set power profile (high performance) (also have specific ones for amd)
 ```powershell 
 powercfg -setactive 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c
 powercfg -h off
 ```
 - disable local intranet file warnings
+- set launch new folder windows to this pc
 - show hidden files/folders
 - show file extensions
 - disable show sync provider notifications
-- set launch new folder windows to this pc
 - configure task manager
 - disable xbox in-game overlay
 - set background, lock screen, and login photo
 - map network drives
 - pin %username% github and watch to quick access
 
-script only
+script only?
  - enableGuestSMBShares
 
 win11 specific?
