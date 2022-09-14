@@ -64,7 +64,7 @@ win11 specific?
 | manual | asdf | asdf | 
 | `hwinfo` | https://www.hwinfo.com/download/ | |
 | `windirstat` | https://windirstat.net/download.html | |
-| `7zip` | https://www.7-zip.org/download.html | change file type associations, set context menus to: extract files, add to archive, check hash |
+| `7zip` | https://www.7-zip.org/download.html change file type associations, set context menus to: extract files, add to archive, check hash | steps |
 | `vlc` | https://www.videolan.org/vlc/download-windows.html | |
 | `goggalaxy` | https://www.gog.com/galaxy | |
 | `mkvtoolnix` | https://www.fosshub.com/MKVToolNix.html | |
