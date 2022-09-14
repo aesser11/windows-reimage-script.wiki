@@ -3,6 +3,14 @@
 - install drivers
   - restart
 - disable privacy checkboxes
+- disable telemetry
+``` powershell
+Set-Service dmwappushservice -StartupType Disabled
+Set-Service dmwappushservice -Status Stopped
+Set-Service DiagTrack -StartupType Disabled
+#Usually errors out, not a big deal since after reboot it will be disabled
+Set-Service DiagTrack -Status Stopped -ErrorAction Ignore
+```
 - disable sticky keys
 - set comms attenuation
 - set time zone
