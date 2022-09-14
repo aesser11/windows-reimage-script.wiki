@@ -5,7 +5,10 @@
 - disable privacy checkboxes
 - disable sticky keys
 - set comms attenuation
-- set time zone `Set-TimeZone -Name "Central Standard Time"`
+- set time zone
+``` powershell 
+Set-TimeZone -Name "Central Standard Time"
+```
 - [install essential 3rd party apps](https://github.com/aesser11/windows-reimage-script/wiki/Manual-Steps#essential-manual)
 - run windows updates
   - restart
@@ -34,7 +37,7 @@ Disable-WindowsOptionalFeature -Online -FeatureName "SMB1Protocol-Client" -NoRes
 Disable-WindowsOptionalFeature -Online -FeatureName "SMB1Protocol-Server" -NoRestart
 ```
 - set power profile (high performance) (also have specific ones for amd)
-```powershell 
+``` powershell 
 powercfg -setactive 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c
 powercfg -h off
 ```
