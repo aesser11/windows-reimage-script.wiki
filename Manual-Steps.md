@@ -12,6 +12,8 @@
 - uninstall trash apps
   - restart & validate
 
+***
+
 ### Personal
 - [install 3rd party apps](https://github.com/aesser11/windows-reimage-script/wiki/Manual-Steps#3rd-party-app-list)
 - configure 3rd party apps
