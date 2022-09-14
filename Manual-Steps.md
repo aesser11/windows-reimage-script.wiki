@@ -3,11 +3,7 @@
 - install drivers
   - restart
 - disable privacy checkboxes
-- install 3rd party apps [dloads](https://github.com/aesser11/windows-reimage-script/wiki/Manual-Steps#essential-manual)
-  - hwinfo
-  - windirstat
-  - 7zip
-    - 7zip: change file type associations, set context menus to: extract files, add to archive, check hash
+- [install essential 3rd party apps](https://github.com/aesser11/windows-reimage-script/wiki/Manual-Steps#essential-manual)
 - set time zone
 - disable sticky keys
 - set comms attenuation
@@ -17,8 +13,7 @@
   - restart & validate
 
 ### Personal
-- install 3rd party apps
-  - chrome, steam, discord, battlenet, spotify, teamviewer, 
+- [install 3rd party apps](https://github.com/aesser11/windows-reimage-script/wiki/Manual-Steps#3rd-party-app-list)
 - configure 3rd party apps
   - teamviewer: whitelist my account, disable random password generation, assign to my account, anything else? 
   - disable GeForce Experience game optimization & in-game overlay (install bundled w/ nvidia drivers)
@@ -29,7 +24,11 @@
   - install windows subsystem for linux
   - install windows sandbox
   - uninstall psv2 smbv1
-- set power profile
+- set power profile (high performance)
+```powershell 
+powercfg -setactive 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c
+powercfg -h off
+```
 - disable local intranet file warnings
 - show hidden files/folders
 - show file extensions
