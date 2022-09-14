@@ -23,9 +23,16 @@
   - default browser (fix edge links >.<)
 - disable mouse acceleration
 - modify windows features
-  - install windows subsystem for linux
-  - install windows sandbox
-  - uninstall psv2 smbv1
+  - install windows sandbox & subsystem for linux && uninstall psv2 & smbv1
+``` powershell
+Enable-WindowsOptionalFeature -Online -FeatureName "Microsoft-Windows-Subsystem-Linux" -NoRestart
+Enable-WindowsOptionalFeature -Online -FeatureName "Containers-DisposableClientVM" -All -NoRestart
+Disable-WindowsOptionalFeature -Online -FeatureName "MicrosoftWindowsPowerShellV2" -NoRestart
+Disable-WindowsOptionalFeature -Online -FeatureName "MicrosoftWindowsPowerShellV2Root" -NoRestart
+Disable-WindowsOptionalFeature -Online -FeatureName "SMB1Protocol" -NoRestart
+Disable-WindowsOptionalFeature -Online -FeatureName "SMB1Protocol-Client" -NoRestart
+Disable-WindowsOptionalFeature -Online -FeatureName "SMB1Protocol-Server" -NoRestart
+```
 - set power profile (high performance)
 ```powershell 
 powercfg -setactive 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c
