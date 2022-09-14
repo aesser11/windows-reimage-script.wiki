@@ -49,21 +49,25 @@ win11 specific?
 - move taskbar to left
 
 ### 3rd party app list
+### Essential Manual
+| app | url | notes |
+|----------|----------|-------|
+| `hwinfo` | https://www.hwinfo.com/download/ | |
+| `windirstat` | https://windirstat.net/download.html | |
+| `7zip` | https://www.7-zip.org/download.html change file type associations, set context menus to: extract files, add to archive, check hash | steps |
+
 | app | url | notes |
 |----------|----------|-------|
 | `chrome` | https://dl.google.com/tag/s/dl/chrome/install/googlechromestandaloneenterprise64.msi | |
 | `discord` | https://discord.com/api/downloads/distributions/app/installers/latest?channel=stable&platform=win&arch=x86 | |
 | `steam` | https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe | |
-| `minecraft java` | https://launcher.mojang.com/download/MinecraftInstaller.msi | |
-| `teamviewer` | https://download.teamviewer.com/download/TeamViewer_Setup_x64.exe whitelist my account, disable random password generation, assign to my account, anything else? | steps |
-| `ea origin` | https://download.dm.origin.com/origin/live/OriginSetup.exe | |
 | `battle.net` | https://www.blizzard.com/en-us/download/confirmation?platform=windows&locale=en_US&product=bnetdesk | |
+| `ea origin` | https://download.dm.origin.com/origin/live/OriginSetup.exe | |
+| `minecraft java` | https://launcher.mojang.com/download/MinecraftInstaller.msi | |
 | `github-desktop` | https://central.github.com/deployments/desktop/desktop/latest/win32 | |
 | `spotify` | https://download.scdn.co/SpotifySetup.exe | |
+| `teamviewer` | https://download.teamviewer.com/download/TeamViewer_Setup_x64.exe whitelist my account, disable random password generation, assign to my account, anything else? | steps |
 | manual download | manual download | manual download | 
-| `hwinfo` | https://www.hwinfo.com/download/ | |
-| `windirstat` | https://windirstat.net/download.html | |
-| `7zip` | https://www.7-zip.org/download.html change file type associations, set context menus to: extract files, add to archive, check hash | steps |
 | `vlc` | https://www.videolan.org/vlc/download-windows.html | |
 | `goggalaxy` | https://www.gog.com/galaxy | |
 | `sublimetext` | https://www.sublimetext.com/download | |
