@@ -18,13 +18,13 @@ Set-TimeZone -Name "Central Standard Time"
 ***
 
 ### Personal
+- disable mouse acceleration
 - [install 3rd party apps](https://github.com/aesser11/windows-reimage-script/wiki/Manual-Steps#3rd-party-app-list)
 - configure 3rd party apps
   - teamviewer: whitelist my account, disable random password generation, assign to my account, anything else? 
   - disable GeForce Experience game optimization & in-game overlay (install bundled w/ nvidia drivers)
 - set default apps
   - default browser (fix edge links >.<)
-- disable mouse acceleration
 - modify windows features
   - install windows sandbox & subsystem for linux && uninstall psv2 & smbv1
 ``` powershell
@@ -36,8 +36,11 @@ Disable-WindowsOptionalFeature -Online -FeatureName "SMB1Protocol" -NoRestart
 Disable-WindowsOptionalFeature -Online -FeatureName "SMB1Protocol-Client" -NoRestart
 Disable-WindowsOptionalFeature -Online -FeatureName "SMB1Protocol-Server" -NoRestart
 ```
-- set power profile (high performance) (also have specific ones for amd)
+- set power profile (high performance) 
 ``` powershell 
+#9935e61f-1661-40c5-ae2f-8495027d5d5d (amd ryzen high performance)
+#8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c (windows high performance)
+
 powercfg -setactive 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c
 powercfg -h off
 ```
