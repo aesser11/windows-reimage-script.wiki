@@ -49,7 +49,7 @@ win11 specific?
 - move taskbar to left
 
 ### 3rd party app list
-### Essential Manual
+#### Essential Manual
 | app | url | notes |
 |----------|----------|-------|
 | `hwinfo` | https://www.hwinfo.com/download/ | |
