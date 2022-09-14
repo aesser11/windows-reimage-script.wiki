@@ -18,7 +18,6 @@
 
 ### Personal
 - install 3rd party apps
-  - geforce experience
   - chrome, steam, discord, battlenet, spotify, teamviewer, 
 - configure 3rd party apps
   - teamviewer: whitelist my account, disable random password generation, assign to my account, anything else? 
