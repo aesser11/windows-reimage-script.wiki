@@ -42,13 +42,40 @@
 - map network drives
 - pin %username% github and watch to quick access
 
-
-
-
 script only
  - enableGuestSMBShares
 
-
-
 win11 specific?
 - move taskbar to left
+
+### 3rd party app list
+| app | url | notes |
+|----------|----------|-------|
+| `ninite auto` | https://ninite.com/7zip-chrome-discord-notepadplusplus-spotify-steam-teamviewer15-vlc-windirstat/ninite.exe | |
+| `chrome` | https://dl.google.com/tag/s/dl/chrome/install/googlechromestandaloneenterprise64.msi | |
+| `discord` | https://discord.com/api/downloads/distributions/app/installers/latest?channel=stable&platform=win&arch=x86 | |
+| `minecraft java` | https://launcher.mojang.com/download/MinecraftInstaller.msi | |
+| `steam` | https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe | |
+| `teamviewer` | https://download.teamviewer.com/download/TeamViewer_Setup_x64.exe | |
+| `ea origin` | https://download.dm.origin.com/origin/live/OriginSetup.exe | |
+| `battle.net` | https://www.blizzard.com/en-us/download/confirmation?platform=windows&locale=en_US&product=bnetdesk | |
+| `github-desktop` | https://central.github.com/deployments/desktop/desktop/latest/win32 | |
+| `spotify` | https://download.scdn.co/SpotifySetup.exe | |
+| `manual` | asdf | | 
+| `vlc` | https://www.videolan.org/vlc/download-windows.html | |
+| `goggalaxy` | https://www.gog.com/galaxy | |
+| `windirstat` | https://windirstat.net/download.html | |
+| `mkvtoolnix` | https://www.fosshub.com/MKVToolNix.html | |
+| `sublimetext` | https://www.sublimetext.com/download | |
+| `7zip` | https://www.7-zip.org/download.html | |
+| `hwinfo` | https://www.hwinfo.com/download/ | |
+| `pia client` | https://www.privateinternetaccess.com/download/windows-vpn#download-windows | |
+| `electrum` | https://electrum.org/#download | |
+| `notepad++` | https://notepad-plus-plus.org/downloads/ | |
+| `rufus` | https://github.com/pbatard/rufus/releases/latest/ | |
+| `qmk msys` | https://github.com/qmk/qmk_distro_msys/releases/latest | |
+| `qmk toolbox` | https://github.com/qmk/qmk_toolbox/releases/latest | |
+
+
+
+
