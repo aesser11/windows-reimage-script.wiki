@@ -4,9 +4,9 @@
   - restart
 - disable privacy checkboxes
 - [install essential 3rd party apps](https://github.com/aesser11/windows-reimage-script/wiki/Manual-Steps#essential-manual)
-- set time zone
 - disable sticky keys
 - set comms attenuation
+- set time zone `Set-TimeZone -Name "Central Standard Time"`
 - run windows updates
   - restart
 - uninstall trash apps
