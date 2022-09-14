@@ -3,7 +3,7 @@
 - install drivers
   - restart
 - disable privacy checkboxes
-- install 3rd party apps
+- install 3rd party apps https://github.com/aesser11/windows-reimage-script/wiki/Manual-Steps#essential-manual
   - hwinfo
   - windirstat
   - 7zip
