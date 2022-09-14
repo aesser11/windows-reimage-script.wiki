@@ -48,6 +48,8 @@ script only
 win11 specific?
 - move taskbar to left
 
+***
+
 ### 3rd party app list
 #### Essential Manual
 | app | url | notes |
