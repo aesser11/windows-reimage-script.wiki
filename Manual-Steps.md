@@ -51,31 +51,30 @@ win11 specific?
 ### 3rd party app list
 | app | url | notes |
 |----------|----------|-------|
-| `ninite auto` | https://ninite.com/7zip-chrome-discord-notepadplusplus-spotify-steam-teamviewer15-vlc-windirstat/ninite.exe | |
 | `chrome` | https://dl.google.com/tag/s/dl/chrome/install/googlechromestandaloneenterprise64.msi | |
 | `discord` | https://discord.com/api/downloads/distributions/app/installers/latest?channel=stable&platform=win&arch=x86 | |
 | `minecraft java` | https://launcher.mojang.com/download/MinecraftInstaller.msi | |
 | `steam` | https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe | |
-| `teamviewer` | https://download.teamviewer.com/download/TeamViewer_Setup_x64.exe | whitelist my account, disable random password generation, assign to my account, anything else? |
+| `teamviewer` | https://download.teamviewer.com/download/TeamViewer_Setup_x64.exe whitelist my account, disable random password generation, assign to my account, anything else? | steps |
 | `ea origin` | https://download.dm.origin.com/origin/live/OriginSetup.exe | |
 | `battle.net` | https://www.blizzard.com/en-us/download/confirmation?platform=windows&locale=en_US&product=bnetdesk | |
 | `github-desktop` | https://central.github.com/deployments/desktop/desktop/latest/win32 | |
 | `spotify` | https://download.scdn.co/SpotifySetup.exe | |
-| manual | asdf | asdf | 
+| manual download | manual download | manual download | 
 | `hwinfo` | https://www.hwinfo.com/download/ | |
 | `windirstat` | https://windirstat.net/download.html | |
 | `7zip` | https://www.7-zip.org/download.html change file type associations, set context menus to: extract files, add to archive, check hash | steps |
 | `vlc` | https://www.videolan.org/vlc/download-windows.html | |
 | `goggalaxy` | https://www.gog.com/galaxy | |
-| `mkvtoolnix` | https://www.fosshub.com/MKVToolNix.html | |
 | `sublimetext` | https://www.sublimetext.com/download | |
+| `notepad++` | https://notepad-plus-plus.org/downloads/ | |
 | `pia client` | https://www.privateinternetaccess.com/download/windows-vpn#download-windows | |
 | `electrum` | https://electrum.org/#download | |
-| `notepad++` | https://notepad-plus-plus.org/downloads/ | |
 | `rufus` | https://github.com/pbatard/rufus/releases/latest/ | |
+| `mkvtoolnix` | https://www.fosshub.com/MKVToolNix.html | |
 | `qmk msys` | https://github.com/qmk/qmk_distro_msys/releases/latest | |
 | `qmk toolbox` | https://github.com/qmk/qmk_toolbox/releases/latest | |
-
+| `ninite` | https://ninite.com | |
 
 
 
