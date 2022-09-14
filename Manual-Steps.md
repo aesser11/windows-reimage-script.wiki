@@ -53,8 +53,8 @@ win11 specific?
 |----------|----------|-------|
 | `chrome` | https://dl.google.com/tag/s/dl/chrome/install/googlechromestandaloneenterprise64.msi | |
 | `discord` | https://discord.com/api/downloads/distributions/app/installers/latest?channel=stable&platform=win&arch=x86 | |
-| `minecraft java` | https://launcher.mojang.com/download/MinecraftInstaller.msi | |
 | `steam` | https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe | |
+| `minecraft java` | https://launcher.mojang.com/download/MinecraftInstaller.msi | |
 | `teamviewer` | https://download.teamviewer.com/download/TeamViewer_Setup_x64.exe whitelist my account, disable random password generation, assign to my account, anything else? | steps |
 | `ea origin` | https://download.dm.origin.com/origin/live/OriginSetup.exe | |
 | `battle.net` | https://www.blizzard.com/en-us/download/confirmation?platform=windows&locale=en_US&product=bnetdesk | |
@@ -75,6 +75,3 @@ win11 specific?
 | `qmk msys` | https://github.com/qmk/qmk_distro_msys/releases/latest | |
 | `qmk toolbox` | https://github.com/qmk/qmk_toolbox/releases/latest | |
 | `ninite` | https://ninite.com | |
-
-
-
