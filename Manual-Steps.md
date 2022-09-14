@@ -56,19 +56,19 @@ win11 specific?
 | `discord` | https://discord.com/api/downloads/distributions/app/installers/latest?channel=stable&platform=win&arch=x86 | |
 | `minecraft java` | https://launcher.mojang.com/download/MinecraftInstaller.msi | |
 | `steam` | https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe | |
-| `teamviewer` | https://download.teamviewer.com/download/TeamViewer_Setup_x64.exe | |
+| `teamviewer` | https://download.teamviewer.com/download/TeamViewer_Setup_x64.exe | whitelist my account, disable random password generation, assign to my account, anything else? |
 | `ea origin` | https://download.dm.origin.com/origin/live/OriginSetup.exe | |
 | `battle.net` | https://www.blizzard.com/en-us/download/confirmation?platform=windows&locale=en_US&product=bnetdesk | |
 | `github-desktop` | https://central.github.com/deployments/desktop/desktop/latest/win32 | |
 | `spotify` | https://download.scdn.co/SpotifySetup.exe | |
-| `manual` | asdf | | 
+| manual | asdf | asdf | 
+| `hwinfo` | https://www.hwinfo.com/download/ | |
+| `windirstat` | https://windirstat.net/download.html | |
+| `7zip` | https://www.7-zip.org/download.html | change file type associations, set context menus to: extract files, add to archive, check hash |
 | `vlc` | https://www.videolan.org/vlc/download-windows.html | |
 | `goggalaxy` | https://www.gog.com/galaxy | |
-| `windirstat` | https://windirstat.net/download.html | |
 | `mkvtoolnix` | https://www.fosshub.com/MKVToolNix.html | |
 | `sublimetext` | https://www.sublimetext.com/download | |
-| `7zip` | https://www.7-zip.org/download.html | |
-| `hwinfo` | https://www.hwinfo.com/download/ | |
 | `pia client` | https://www.privateinternetaccess.com/download/windows-vpn#download-windows | |
 | `electrum` | https://electrum.org/#download | |
 | `notepad++` | https://notepad-plus-plus.org/downloads/ | |
