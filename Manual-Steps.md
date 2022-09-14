@@ -1,6 +1,11 @@
-### Step 1
-- `asdf`
+## Steps
+### Essential Fixes
+- 
 
-### Step 2
-- `fdsa
+ 
+
+
+### Personal Preferences
+- move taskbar to left
+- default browser (fix edge links >.<)
 
