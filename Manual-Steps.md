@@ -65,6 +65,7 @@ powercfg -h off
 - settings -> display -> enable hardware accelerated gpu scheduling
 - settings -> display -> enable variable refresh rate
 - settings -> display -> enable optimizations for windowed games
+
 ***
 
 ### 3rd party app list
