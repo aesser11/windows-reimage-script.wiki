@@ -1,4 +1,4 @@
-# PAGE HAS MOVED TO https://github.com/aesser11/home-lab/wiki/New-PC-Setup
+# PAGE HAS MOVED to https://github.com/aesser11/home-lab/wiki/New-PC-Setup
 
 ***
 ***
