@@ -1,7 +1,5 @@
 ## Steps
 ### Essential
-- install drivers
-  - restart
 - disable privacy checkboxes
 - disable telemetry
 ``` powershell
