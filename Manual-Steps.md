@@ -22,6 +22,7 @@ Set-TimeZone -Name "Central Standard Time"
 
 ### Personal
 - disable mouse acceleration
+- move taskbar to left
 - [install 3rd party apps](https://github.com/aesser11/windows-reimage-script/wiki/Manual-Steps#3rd-party-app-list)
 - configure 3rd party apps
   - teamviewer: whitelist my account, disable random password generation, assign to my account, anything else? 
@@ -64,13 +65,6 @@ powercfg -h off
 - settings -> display -> enable hardware accelerated gpu scheduling
 - settings -> display -> enable variable refresh rate
 - settings -> display -> enable optimizations for windowed games
-
-script only?
- - enableGuestSMBShares
-
-win11 specific?
-- move taskbar to left
-
 ***
 
 ### 3rd party app list
