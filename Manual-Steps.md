@@ -1,3 +1,7 @@
+# PAGE HAS MOVED TO https://github.com/aesser11/home-lab/wiki/New-PC-Setup
+
+***
+
 ## Steps
 ### Essential
 - disable privacy checkboxes
