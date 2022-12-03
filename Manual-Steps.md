@@ -65,6 +65,9 @@ powercfg -h off
 - set background, lock screen, and login photo
 - map network drives
 - pin %username% github and watch to quick access
+- settings -> display -> enable hardware accelerated gpu scheduling
+- settings -> display -> enable variable refresh rate
+- settings -> display -> enable optimizations for windowed games
 
 script only?
  - enableGuestSMBShares
