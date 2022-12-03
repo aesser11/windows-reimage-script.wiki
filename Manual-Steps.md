@@ -88,7 +88,7 @@ win11 specific?
 | app | url | notes |
 |----------|----------|-------|
 | `chrome` | https://dl.google.com/tag/s/dl/chrome/install/googlechromestandaloneenterprise64.msi | |
-| `discord` | https://discord.com/api/downloads/distributions/app/installers/latest?channel=stable&platform=win&arch=x86 disable in-game overlay | |
+| `discord` | https://discord.com/api/downloads/distributions/app/installers/latest?channel=stable&platform=win&arch=x86 disable in-game overlay | steps |
 | `steam` | https://cdn.cloudflare.steamstatic.com/client/installer/SteamSetup.exe | |
 | `battle.net` | https://www.blizzard.com/en-us/download/confirmation?platform=windows&locale=en_US&product=bnetdesk | |
 | `ea origin` | https://download.dm.origin.com/origin/live/OriginSetup.exe | |
