@@ -15,8 +15,6 @@ Set-Service DiagTrack -Status Stopped -ErrorAction Ignore
 Set-TimeZone -Name "Central Standard Time"
 ```
 - [install essential 3rd party apps](https://github.com/aesser11/windows-reimage-script/wiki/Manual-Steps#essential-manual)
-- run windows updates
-  - restart
 - uninstall trash apps (appx package commands)
   - restart & validate
 
